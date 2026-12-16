@@ -4,23 +4,27 @@
 
 Review carrier invoices, duplicate charges and refunds across months. Work offline in English or Chinese.
 
-[免费版 1.4.1 · Free ZIP](https://yunfei-zhentan.deed.page/yunfei-free-v1.4.1.zip) · [中文免费对账](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&via=github) · [Check in English](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?via=github) · [中文下载页](https://yunfei-zhentan.deed.page/) · [Downloads](https://yunfei-zhentan.deed.page/en.html)
+[免费版 1.4.2 · Free ZIP](https://yunfei-zhentan.deed.page/yunfei-free.zip) · [中文免费对账](https://yunfei-zhentan.deed.page/reader.html?lang=zh&via=github) · [Check in English](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?via=github) · [中文下载页](https://yunfei-zhentan.deed.page/) · [Downloads](https://yunfei-zhentan.deed.page/en.html)
 
 **Windows 和 Mac 通用**　免费版不限核对次数，可以查看全部差异、下载订单表和固定示例。要把自己的账单整理成内部报告、计费重复核表、物流商清单或邮件草稿，可以[对比报告](https://yunfei-zhentan.huedbrine10.chatgpt.site/pro?via=github)或[在面包多购买 1.4.0 完整版，¥39.90 一次买断](https://mbd.pub/o/bread/YZaYmJlpZw==)。
 
 **Windows and Mac**　Unlimited checks, order sheets and fixed examples are free. [Compare reports](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/pro?via=github) or [buy Pro 1.4.0](https://mbd.pub/o/bread/YZaYmJlpZw==) to export your own reports, weight reviews, carrier sheets and email drafts. One payment of CNY 39.90 via Chinese checkout. Both editions include English and Chinese.
 
-**按计费重拆分差额**　账单比预计多了半公斤，10.40 元差额里，重量能解释 8.40 元。[看另外 2 元怎么核实](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&show=rates&case=weight&via=github)。支持免费试算和示例导出。导出自己整批运单的重量复核表需完整版。
+**核对完，怎样交给物流商？** 先看[虚构运单的复核清单](https://yunfei-zhentan.deed.page/carrier-example.xlsx)。免费版 1.4.2 会提示当前筛选范围内有几票可整理，示例始终使用固定数据。需要自己的清单时，可从免费版直接打开[面包多商品页](https://mbd.pub/o/bread/YZaYmJlpZw==)或扫码。购买后，在电脑上用同一账号下载完整版，重新导入原始账单。请保留原文件。
+
+**Need a file for your carrier?** [Preview a sample workbook](https://yunfei-zhentan.deed.page/carrier-en.xlsx). Free 1.4.2 shows the count for your selection and exports fictional examples only. To use your own data, [get Pro](https://mbd.pub/o/bread/YZaYmJlpZw==) through the Chinese store. If you pay by phone, sign in on your computer with the same account and import the original files again.
+
+**按计费重拆分差额**　账单比预计多了半公斤，10.40 元差额里，重量能解释 8.40 元。[看另外 2 元怎么核实](https://yunfei-zhentan.deed.page/reader.html?lang=zh&show=rates&case=weight&via=github)。支持免费试算和示例导出。导出自己整批运单的重量复核表需完整版。
 
 **New billable weight review**　An extra half-kilo explains CNY 8.40 of a CNY 10.40 gap on a fictional parcel. [See the split](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?show=rates&case=weight&via=github). Inspect all rows and try the sample export for free. Exporting your own weight review requires Pro.
 
-十月两次各扣 86 元，十一月退回 86 元，净扣多少？[直接看这笔流水](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&show=sample&case=10286&via=github)。点「跨月记录」筛出同一运单的不同月份，再用明细页的左右箭头逐票核对。全部使用虚构记录，你可以先试再导入文件。
+十月两次各扣 86 元，十一月退回 86 元，净扣多少？[直接看这笔流水](https://yunfei-zhentan.deed.page/reader.html?lang=zh&show=sample&case=10286&via=github)。点「跨月记录」筛出同一运单的不同月份，再用明细页的左右箭头逐票核对。全部使用虚构记录，你可以先试再导入文件。
 
 Two CNY 86 charges in October and one CNY 86 credit in November. [Review the three transactions](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?show=sample&case=10286&via=github). Select **Multi-month** to see other shipments spanning billing periods. Step through them with the arrow keys or the on-screen buttons. All example data is fictional.
 
-[核对 eBay 面单费](https://yunfei-zhentan.huedbrine10.chatgpt.site/ebay?via=github) · [Check eBay label fees](https://yunfei-zhentan.huedbrine10.chatgpt.site/ebay-en?via=github) · [面单退款试算](https://yunfei-zhentan.huedbrine10.chatgpt.site/labels?via=github) · [Label refund calculator](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/labels?via=github)
+[核对 eBay 面单费](https://yunfei-zhentan.deed.page/ebay.html?via=github) · [Check eBay label fees](https://yunfei-zhentan.huedbrine10.chatgpt.site/ebay-en?via=github) · [面单退款试算](https://yunfei-zhentan.huedbrine10.chatgpt.site/labels?via=github) · [Label refund calculator](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/labels?via=github)
 
-[按订单核对 Shopify 运费与面单成本](https://yunfei-zhentan.huedbrine10.chatgpt.site/shopify?via=github) · [Compare Shopify shipping charges with label costs](https://yunfei-zhentan.huedbrine10.chatgpt.site/shopify-en?via=github)
+[按订单核对 Shopify 运费与面单成本](https://yunfei-zhentan.deed.page/shopify.html?via=github) · [Compare Shopify shipping charges with label costs](https://yunfei-zhentan.huedbrine10.chatgpt.site/shopify-en?via=github)
 
 Shopify 和 eBay 为免费网页工具，需另行打开。ZIP 包含离线物流对账工具。
 
@@ -36,7 +40,7 @@ The free Shopify and eBay checks run on the web. The ZIP contains the offline ca
 
 ## 没有预估运费？先按价卡计算
 
-[批量复算，含 4 票示例](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&via=github&show=rates) · [单票体积重计算器](https://yunfei-zhentan.huedbrine10.chatgpt.site/weight?via=github) · [GitHub 发行版](https://github.com/zhuangyuan8585-spec/yunfei-zhentan/releases)
+[批量复算，含 4 票示例](https://yunfei-zhentan.deed.page/reader.html?lang=zh&via=github&show=rates) · [单票体积重计算器](https://yunfei-zhentan.huedbrine10.chatgpt.site/weight?via=github) · [GitHub 发行版](https://github.com/zhuangyuan8585-spec/yunfei-zhentan/releases)
 
 每票一件，保留运单号、长宽高和实重。按同一线路、币种和价卡分批，每批最多 20,000 票。支持厘米和公斤、英寸和磅。可下载生成的 Excel 订单表，在本机保存价卡。多件合并、分段变价、最低消费、百分比附加费、折扣和税费请按合同另算。
 
@@ -44,7 +48,7 @@ The free Shopify and eBay checks run on the web. The ZIP contains the offline ca
 
 ## 先看一笔跨月退款
 
-[打开两扣一退的虚构样例](https://yunfei-zhentan.huedbrine10.chatgpt.site/?via=github&lang=zh&show=sample&case=10286)。10 月扣了两笔 86 元，11 月退了 86 元，净扣 86 元。核对时，先看同一票的完整流水，再决定是否向物流商询问。
+[打开两扣一退的虚构样例](https://yunfei-zhentan.deed.page/reader.html?via=github&lang=zh&show=sample&case=10286)。10 月扣了两笔 86 元，11 月退了 86 元，净扣 86 元。核对时，先看同一票的完整流水，再决定是否向物流商询问。
 
 | 虚构运单 | 账单明细 | 下一步 |
 | --- | --- | --- |
@@ -59,7 +63,7 @@ The free Shopify and eBay checks run on the web. The ZIP contains the offline ca
 3. **订单表可选**。每票一行，填运单号、退款前预估运费、币种和可选的应退金额。长单号和前导零用文本保存。
 4. 点 **核对列名** 检查表头、金额格式、日期顺序、币种和扣款方向，再点 **开始对账**。核实原始凭证和合同后再确认差额。
 
-[下载 Excel 样表](https://yunfei-zhentan.huedbrine10.chatgpt.site/templates?via=github) · [操作演示](https://yunfei-zhentan.huedbrine10.chatgpt.site/guide?via=github) · [匿名反馈](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&via=github&show=survey)
+[下载 Excel 样表](https://yunfei-zhentan.huedbrine10.chatgpt.site/templates?via=github) · [操作演示](https://yunfei-zhentan.huedbrine10.chatgpt.site/guide?via=github) · [匿名反馈](https://yunfei-zhentan.deed.page/reader.html?lang=zh&via=github&show=survey)
 
 ## English guide
 
@@ -85,6 +89,6 @@ Use single-piece shipments with equal increments. Calculate multi-piece rates, m
 
 [中文帮助](https://yunfei-zhentan.huedbrine10.chatgpt.site/support?via=github) · [Help](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/support?via=github)
 
-yunfei-free-v1.4.1.zip · SHA-256
+[yunfei-free-v1.4.2.zip](https://yunfei-zhentan.deed.page/yunfei-free-v1.4.2.zip) · SHA-256
 
-`9bc220890051a07ec4eb921a0ab8ab1a138e6c48c8a8a3a5fb4d0162bbbcfe07`
+`76d762a7ec201ffc751f45af8d69084d131b5137ec198aa38dfc88c239ecbf3f`
