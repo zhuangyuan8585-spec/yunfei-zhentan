@@ -4,7 +4,15 @@
 
 同一票运费扣了两次，第二笔后来退了吗？用运单号合并多期账单，逐笔核实扣款、补扣和退款。**可以免费核对自己的 Excel 并查看全部结果。账单在本机处理，无需注册。**
 
-**1.1.0** 支持中文和英文，可直接从 Excel 粘贴带表头的数据。小数点、小数逗号和日期顺序可单独指定。不同币种分开计算，不做换汇。
+**1.2.0** 增加按箱规批量算运费，可把估算结果直接用作订单表。支持中文和英文，可直接从 Excel 粘贴带表头的数据。小数点、小数逗号和日期顺序可单独指定。不同币种分开计算，不做换汇。
+
+## 没有预估运费？先按价卡计算
+
+[批量复算，含 4 票示例](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&via=github&show=rates) · [单票体积重计算器](https://yunfei-zhentan.huedbrine10.chatgpt.site/weight?via=github) · [GitHub 发行版](https://github.com/zhuangyuan8585-spec/yunfei-zhentan/releases)
+
+每票一件，保留运单号、长宽高和实重。按同一线路、币种和价卡分批，每批最多 20,000 票。支持厘米和公斤、英寸和磅。可下载生成的 Excel 订单表，在本机保存价卡。多件合并、分段变价、最低消费、百分比附加费、折扣和税费请按合同另算。
+
+**一票 4 公斤的包裹为什么补扣 16.80 元？** 外箱 40 × 30 × 20 厘米，示例体积系数 5000，体积重 4.8 公斤。假设首重 0.5 公斤收 13.70 元，每续 0.5 公斤收 8.40 元，进位到 5 公斤后比仅按实重多两档。把体积系数改为 6000，差额就要另找原因。
 
 ## 先看一笔跨月退款
 
@@ -27,6 +35,12 @@
 
 ## English guide
 
+[Estimate up to 20,000 parcels at a time](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?via=github&show=rates) · [Dimensional weight calculator](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/weight?via=github) · [GitHub releases](https://github.com/zhuangyuan8585-spec/yunfei-zhentan/releases)
+
+**No estimated costs?** In v1.2.0, paste or import parcel dimensions and weights in cm/kg or in/lb. Use one lane, currency and rate card per batch. Choose the divisor, base fee, weight step and rounding rule from your contract. Download the generated orders or use them directly in the invoice checker. Saved JSON rate cards contain your prices and no parcel rows. Keep them private.
+
+Use single-piece shipments with equal increments. Calculate multi-piece rates, minimums, varying tiers, discounts, taxes and percentage charges separately.
+
 **Was the second charge reversed?** Two charges of CNY 86 in October and one credit of CNY 86 in November leave a net charge of CNY 86. Review the transaction history before disputing a charge.
 
 [Open the English app](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?via=github) · [Walkthrough and sample spreadsheets](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/guide?via=github) · [Download the free offline app](https://yunfei-zhentan.huedbrine10.chatgpt.site/yunfei-free.zip)
@@ -42,6 +56,6 @@
 - 免费版可查看自有账单的结果，内置示例可体验导出。自有数据的报告、物流商核对清单和邮件草稿导出属于完整版功能。 / Review all results for free. Try exports with the built-in sample. Exporting your own reports, carrier checklists and email drafts requires the full edition.
 - 可以分享未修改的免费 ZIP，请勿转售。公开反馈请只用虚构数据。 / Share the unmodified free ZIP. No resale. Only use fictional data in public issues. Never include real tracking IDs, invoices or personal information.
 
-Free ZIP v1.1.0 · SHA-256
+Free ZIP v1.2.0 · SHA-256
 
-`170cc6a959127c75e289d73b2e72ca88d49db8483ad1a9b047da56e97b2abd4d`
+`36ead1b516ebdd498af0d2bc34cea9aa7f46e5d77ebce996bb784004ba5189b1`
