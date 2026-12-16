@@ -1,5 +1,7 @@
 # 运费侦探 · Yunfei shipping invoice checker
 
+[中文 Excel 公式表](https://yunfei-zhentan.huedbrine10.chatgpt.site/excel?via=github) · [Free Excel workbook](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/excel?via=github) · [版本与定价](https://yunfei-zhentan.huedbrine10.chatgpt.site/pro?via=github#plans) · [Compare reports & pricing](https://yunfei-zhentan.huedbrine10.chatgpt.site/en/pro?via=github#plans)
+
 [中文免费对账](https://yunfei-zhentan.huedbrine10.chatgpt.site/?lang=zh&via=github) · [Try in English](https://yunfei-zhentan.huedbrine10.chatgpt.site/en?via=github) · [离线版 / Free offline ZIP](https://yunfei-zhentan.huedbrine10.chatgpt.site/yunfei-free.zip) · [English guide](#english-guide)
 
 同一票运费扣了两次，第二笔后来退了吗？用运单号合并多期账单，逐笔核实扣款、补扣和退款。**可以免费核对自己的 Excel 并查看全部结果。账单在本机处理，无需注册。**
